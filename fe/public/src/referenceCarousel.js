@@ -25,6 +25,14 @@ gefühlt.`, author: 'Laura B.', nameChanged: true
 bereue.Ich kann sie wirklich weiter empfehlen.
   `, author: 'Christian S.'
     },
+    {
+      reference: `Wir sind mit dem Wunsch in die Beratung gegangen, wieder besser miteinander reden zu können – und genau das haben wir hier gelernt.
+                    Vom ersten Moment an wurde ein sicherer Raum geschaffen, in dem wir uns beide ehrlich aussprechen konnten, während die Gespräche stets ruhig und kompetent begleitet wurden.
+                    Es wurde flexibel und aufmerksam auf unsere individuellen Bedürfnisse eingegangen.
+                    Besonders hilfreich fanden wir, dass wir konkrete Ziele definiert und im Verlauf immer wieder gemeinsam überprüft haben.
+                    Wir nehmen sehr viel für unseren Alltag mit und sind sehr dankbar für diese Begleitung.
+                    Eine uneingeschränkte Empfehlung! Herzlichen Dank Theresa!`, author: 'Sabine & Stefan', nameChanged: true
+    },
   ];
 
   _referencesContainer = document.getElementById('references-container');
